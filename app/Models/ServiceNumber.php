@@ -8,7 +8,7 @@ use App\Enums\ServiceNumber\ServiceNumberStatusEnum;
 
 class ServiceNumber extends Model
 {
-    use HasUuids;
+
 
     protected $fillable = [
         'flow_id', 'name', 'phone_number', 'twilio_sid', 'twilio_token', 'status'

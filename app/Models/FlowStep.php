@@ -8,7 +8,7 @@ use App\Enums\Flow\FlowStepExpectedAnswerTypeEnum;
 
 class FlowStep extends Model
 {
-    use HasUuids;
+
 
     protected $fillable = [
         'flow_id',
@@ -37,6 +37,9 @@ class FlowStep extends Model
 
     public function answers() {
         return $this->hasMany(Answer::class, 'flow_step_id');
+    }
+    public function actions() {
+        return $this->hasMany(FlowStepAction::class, 'flow_step_id');
     }
 
 }

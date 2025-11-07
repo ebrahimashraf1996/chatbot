@@ -8,7 +8,7 @@ use App\Enums\Conversation\ConversationStatusEnum;
 
 class Conversation extends Model
 {
-    use HasUuids;
+
 
     protected $fillable = [
         'user_phone', 'service_number_id', 'current_step_id', 'status', 'finished_at'

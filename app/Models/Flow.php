@@ -8,7 +8,7 @@ use App\Enums\Flow\FlowStatusEnum;
 
 class Flow extends Model
 {
-    use HasUuids;
+
 
     protected $fillable = [
          'name', 'description', 'status'
@@ -20,6 +20,10 @@ class Flow extends Model
 
 
 
+    public function firstStep()
+    {
+        return $this->hasOne(FlowStep::class, 'flow_id');
+    }
     public function steps()
     {
         return $this->hasMany(FlowStep::class);

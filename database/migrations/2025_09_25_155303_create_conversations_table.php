@@ -12,13 +12,21 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('conversations', function (Blueprint $table) {
-            $table->uuid('id')->primary();
+            $table->id();
             $table->string('user_phone');
-            $table->foreignUuid('service_number_id')->constrained('service_numbers')->cascadeOnDelete();
-            $table->foreignUuid('current_step_id')->nullable()->constrained('flow_steps')->nullOnDelete();
+            $table->foreignId('service_number_id')->constrained('service_numbers')->cascadeOnDelete();
+            $table->foreignId('current_step_id')->nullable()->constrained('flow_steps')->nullOnDelete();
             $table->string('status')->default('active')->comment("From ConversationStatusEnum");
+            $table->json('context')->nullable()
+                ->comment('Stores variables like {customer_name, order_id, etc}');
+
             $table->dateTime('finished_at')->nullable();
             $table->timestamps();
+
+            $table->index(['user_phone', 'status']);
+            $table->index(['service_number_id', 'status']);
+            $table->index('created_at');
+
         });
     }
 

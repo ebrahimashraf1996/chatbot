@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Answer extends Model
 {
-    use HasUuids;
+
 
     protected $fillable = [
         'flow_step_id', 'answer_value', 'answer_label', 'next_step_id'

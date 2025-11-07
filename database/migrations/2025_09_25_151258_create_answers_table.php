@@ -12,12 +12,16 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('answers', function (Blueprint $table) {
-            $table->uuid('id')->primary();
-            $table->foreignUuid('flow_step_id')->nullable()->constrained('flow_steps')->nullOnDelete();
+            $table->id();
+            $table->foreignId('flow_step_id')->nullable()->constrained('flow_steps')->nullOnDelete();
+            $table->foreignId('next_step_id')->nullable()->constrained('flow_steps')->nullOnDelete();
             $table->integer('answer_value');
             $table->string('answer_label');
-            $table->foreignUuid('next_step_id')->nullable()->constrained('flow_steps')->nullOnDelete();
+            $table->string('status')->default('active')->comment("From AnswerStatusEnum
+            active, inactive, disabled");
             $table->timestamps();
+
+            $table->index('flow_step_id');
         });
     }
 

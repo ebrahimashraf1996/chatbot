@@ -7,6 +7,8 @@ enum ConversationStatusEnum: string
 {
     case Active = 'active';
     case Finished = 'finished';
+    case Abandoned = 'abandoned';
+    case Failed = 'failed';
 
     public function getLabel(): ?string
     {

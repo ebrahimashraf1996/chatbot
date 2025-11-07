@@ -12,12 +12,20 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('messages', function (Blueprint $table) {
-            $table->uuid('id')->primary();
-            $table->foreignUuid('conversation_id')->constrained('conversations')->cascadeOnDelete();
-            $table->foreignUuid('step_id')->nullable()->constrained('flow_steps')->nullOnDelete();
+            $table->id();
+            $table->foreignId('conversation_id')->constrained('conversations')->cascadeOnDelete();
+            $table->foreignId('step_id')->nullable()->constrained('flow_steps')->nullOnDelete();
             $table->text('user_message')->nullable();
             $table->text('bot_response')->nullable();
+            $table->string('message_type')->default('text')
+                ->comment('text, image, video, document, audio, location, contact, sticker');
+
+            $table->string('media_url')->nullable();
             $table->timestamps();
+
+            $table->index('conversation_id');
+            $table->index('created_at');
+
         });
     }
 

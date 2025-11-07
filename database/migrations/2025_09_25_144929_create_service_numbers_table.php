@@ -12,14 +12,18 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('service_numbers', function (Blueprint $table) {
-            $table->uuid('id')->primary();
-            $table->foreignUuid('flow_id')->nullable()->constrained('flows')->nullOnDelete();
+            $table->id();
+            $table->foreignId('flow_id')->nullable()->constrained('flows')->nullOnDelete();
             $table->string('name');
             $table->string('phone_number')->unique();
-            $table->string('twilio_sid');
-            $table->string('twilio_token');
+            $table->time('in');
+            $table->time('out');
             $table->string('status')->default('active')->comment("From ServiceNumberStatusEnum");
             $table->timestamps();
+
+            $table->index('phone_number');
+            $table->index('status');
+
         });
     }
 

@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Message extends Model
 {
-    use HasUuids;
+
 
     protected $fillable = [
         'conversation_id', 'step_id', 'user_message', 'bot_response'

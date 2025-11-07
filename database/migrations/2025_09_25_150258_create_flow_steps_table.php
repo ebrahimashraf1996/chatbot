@@ -12,14 +12,32 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('flow_steps', function (Blueprint $table) {
-            $table->uuid('id')->primary();
-            $table->foreignUuid('flow_id')->constrained('flows')->cascadeOnDelete();
-            $table->foreignUuid('next_step_id')->nullable()->constrained('flow_steps')->nullOnDelete();
-            $table->string('expected_answer_type')->default('text')->comment("From FlowStepExpectedAnswerTypeEnum");
+            $table->id();
+            $table->foreignId('flow_id')->constrained('flows')->cascadeOnDelete();
+            $table->foreignId('next_step_id')->nullable()->constrained('flow_steps')->nullOnDelete();
+
             $table->text('question_text');
+            $table->string('expected_answer_type')->default('text')->comment("From FlowStepExpectedAnswerTypeEnum
+            Text, Number, Choice, MultiChoices, Date, Time, Phone, Url, Location, File, End ");
+
             $table->boolean('is_start')->default(false);
             $table->boolean('is_end')->default(false);
+            $table->integer('order')->default(0);
+            $table->integer('delay_duration')->default(5);
+
+            $table->string('step_type')->default('question')->comment('From FlowStepTypeEnum
+                question, action');
+
+            $table->json('validation_rules')->nullable()
+                ->comment('Validation rules: {regex, min, max, etc}');
+
             $table->timestamps();
+
+            $table->index(['flow_id', 'order']);
+            $table->index('is_start');
+            $table->index('step_type');
+
+
         });
     }
 
