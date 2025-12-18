@@ -1,0 +1,914 @@
+[
+    {
+        "id": 113,
+        "name": "السعر الشهري",
+        "parent_id": null,
+        "lft": 16,
+        "rgt": 17,
+        "depth": 1
+    },
+    {
+        "id": 128,
+        "name": "صور الشقة",
+        "parent_id": null,
+        "lft": 18,
+        "rgt": 19,
+        "depth": 1
+    },
+    {
+        "id": 129,
+        "name": "عنوان الشقة",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 130,
+        "name": "عدد الغرف",
+        "parent_id": null,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1
+    },
+    {
+        "id": 131,
+        "name": "عدد الحمامات",
+        "parent_id": null,
+        "lft": 14,
+        "rgt": 15,
+        "depth": 1
+    },
+    {
+        "id": 136,
+        "name": "يوم المغادرة",
+        "parent_id": null,
+        "lft": 20,
+        "rgt": 21,
+        "depth": 1
+    },
+    {
+        "id": 137,
+        "name": "يوم الوصول",
+        "parent_id": null,
+        "lft": 22,
+        "rgt": 23,
+        "depth": 1
+    },
+    {
+        "id": 138,
+        "name": "صوره",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 139,
+        "name": "اسم المنتج",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 140,
+        "name": "وصف المنتج",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 141,
+        "name": "سعر المنتج",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 142,
+        "name": "المقاس",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 143,
+        "name": "صور السيارة",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 144,
+        "name": "نوع السيارة",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 146,
+        "name": "سنة الصنع",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 147,
+        "name": "سعر اليوم",
+        "parent_id": null,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1
+    },
+    {
+        "id": 148,
+        "name": "ملاحظات",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 149,
+        "name": "العنوان",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 150,
+        "name": "مساحة الشقة",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 151,
+        "name": "عدد الغرف",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 152,
+        "name": "عدد الحمامات",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 153,
+        "name": "مسجلة بالشهر العقاري",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 154,
+        "name": "سعر البيع",
+        "parent_id": null,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1
+    },
+    {
+        "id": 155,
+        "name": "ملاحظات المالك",
+        "parent_id": null,
+        "lft": 14,
+        "rgt": 15,
+        "depth": 1
+    },
+    {
+        "id": 156,
+        "name": "صور المنتج",
+        "parent_id": null,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1
+    },
+    {
+        "id": 157,
+        "name": "الكمية",
+        "parent_id": null,
+        "lft": 14,
+        "rgt": 15,
+        "depth": 1
+    },
+    {
+        "id": 158,
+        "name": "ملاحظات",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 160,
+        "name": "وصف الخدمه",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 161,
+        "name": "صوره الخدمه",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 163,
+        "name": "عدد الاشخاص",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 164,
+        "name": "صور التذاكر",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 165,
+        "name": "الهوية الوطنية",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 166,
+        "name": "المطلوب",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 167,
+        "name": "ملاحظات",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 168,
+        "name": "المرفقات",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 169,
+        "name": "صورة عرض",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 170,
+        "name": "نوع السيارة",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 171,
+        "name": "سنة الصنع",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 172,
+        "name": "صور السيارة",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 173,
+        "name": "مكان الانطلاق",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 174,
+        "name": "مكان الوصول",
+        "parent_id": null,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1
+    },
+    {
+        "id": 175,
+        "name": "موعد الانطلاق",
+        "parent_id": null,
+        "lft": 14,
+        "rgt": 15,
+        "depth": 1
+    },
+    {
+        "id": 177,
+        "name": "نوع مقدم الخدمه",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 178,
+        "name": "موقع الشقه",
+        "parent_id": null,
+        "lft": 24,
+        "rgt": 25,
+        "depth": 1
+    },
+    {
+        "id": 179,
+        "name": "نوع مقدم الخدمه",
+        "parent_id": null,
+        "lft": 16,
+        "rgt": 17,
+        "depth": 1
+    },
+    {
+        "id": 185,
+        "name": "عنوان المحل",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 186,
+        "name": "مساحة المحل",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 187,
+        "name": "صور المحل",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 188,
+        "name": "نوع العرض",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 189,
+        "name": "السعر",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 190,
+        "name": "الفندق المطلوب",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 191,
+        "name": "نوع الغرفة",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 192,
+        "name": "الاطلالة",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 196,
+        "name": "نوع رحله",
+        "parent_id": null,
+        "lft": 16,
+        "rgt": 17,
+        "depth": 1
+    },
+    {
+        "id": 197,
+        "name": "لينك فيديو",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 198,
+        "name": "لينك فيديو",
+        "parent_id": null,
+        "lft": 18,
+        "rgt": 19,
+        "depth": 1
+    },
+    {
+        "id": 199,
+        "name": "عنوان",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 200,
+        "name": "مساحه",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 201,
+        "name": "نوع مقدم الخدمه",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 202,
+        "name": "نوع عرض",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 203,
+        "name": "ملحوظه",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 204,
+        "name": "فيديو اختيارى",
+        "parent_id": null,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1
+    },
+    {
+        "id": 205,
+        "name": "وصف خدمه",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 206,
+        "name": "صور خدمه",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 207,
+        "name": "عدد غرف",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 208,
+        "name": "نوع غرفه",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 209,
+        "name": "يوم مغادره",
+        "parent_id": null,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1
+    },
+    {
+        "id": 210,
+        "name": "يوم وصول",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 211,
+        "name": "اسم فندق",
+        "parent_id": null,
+        "lft": 14,
+        "rgt": 15,
+        "depth": 1
+    },
+    {
+        "id": 212,
+        "name": "وصف الخدمه",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 213,
+        "name": "نوع الذبيحه",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 214,
+        "name": "صور للخدمه",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 215,
+        "name": "موعد توصيل",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 216,
+        "name": "وصف الخدمه",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 217,
+        "name": "صوره الخدمه",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 218,
+        "name": "ذبائح متوفره",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 220,
+        "name": "وزن الذبيحه (تقريبى)",
+        "parent_id": null,
+        "lft": 14,
+        "rgt": 15,
+        "depth": 1
+    },
+    {
+        "id": 221,
+        "name": "العدد ( بالجوز)",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 222,
+        "name": "نوع",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 223,
+        "name": "موعد توصيل",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 224,
+        "name": "مكان توصيل ( منطقه)",
+        "parent_id": null,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1
+    },
+    {
+        "id": 225,
+        "name": "منطقه توصيل",
+        "parent_id": null,
+        "lft": 16,
+        "rgt": 17,
+        "depth": 1
+    },
+    {
+        "id": 226,
+        "name": "وصف الخدمه",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 227,
+        "name": "الخدمة المطلوبة",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 228,
+        "name": "الجامعه المطلوبه",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 229,
+        "name": "المرفقات مطلوبه ( الشهادات الدراسية - شهادة الميلاد )",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 230,
+        "name": "كليات او تخصصات",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 231,
+        "name": "وصف الخدمه",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 232,
+        "name": "الخدمات المتوفره",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 233,
+        "name": "الخدمة المطلوبة",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 234,
+        "name": "وصف خدمه",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 235,
+        "name": "مده الحصة",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 236,
+        "name": "سعر الحصة",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 237,
+        "name": "البرنامج المستخدم",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 238,
+        "name": "المرحله التعليميه",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 239,
+        "name": "اسماء كورسات",
+        "parent_id": null,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1
+    },
+    {
+        "id": 240,
+        "name": "صور الشقة",
+        "parent_id": null,
+        "lft": 20,
+        "rgt": 21,
+        "depth": 1
+    },
+    {
+        "id": 241,
+        "name": "وصف خدمه",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 242,
+        "name": "صور المطلوب",
+        "parent_id": null,
+        "lft": 4,
+        "rgt": 5,
+        "depth": 1
+    },
+    {
+        "id": 243,
+        "name": "ملاحظات",
+        "parent_id": null,
+        "lft": 6,
+        "rgt": 7,
+        "depth": 1
+    },
+    {
+        "id": 244,
+        "name": "مميزات السيارة",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 246,
+        "name": "test",
+        "parent_id": null,
+        "lft": 2,
+        "rgt": 3,
+        "depth": 1
+    },
+    {
+        "id": 247,
+        "name": "يوم مغادره او الوصول",
+        "parent_id": null,
+        "lft": 10,
+        "rgt": 11,
+        "depth": 1
+    },
+    {
+        "id": 248,
+        "name": "ساعه مغادره او الوصول",
+        "parent_id": null,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1
+    },
+    {
+        "id": 249,
+        "name": "نوع خدمه",
+        "parent_id": null,
+        "lft": 14,
+        "rgt": 15,
+        "depth": 1
+    },
+    {
+        "id": 250,
+        "name": "وصف الخدمه",
+        "parent_id": null,
+        "lft": 8,
+        "rgt": 9,
+        "depth": 1
+    },
+    {
+        "id": 253,
+        "name": "صوره",
+        "parent_id": null,
+        "lft": 0,
+        "rgt": 0,
+        "depth": 0
+    },
+    {
+        "id": 254,
+        "name": "الخدمه المطلوبه",
+        "parent_id": null,
+        "lft": 0,
+        "rgt": 0,
+        "depth": 0
+    },
+    {
+        "id": 255,
+        "name": "صوره ( اختيارى)",
+        "parent_id": null,
+        "lft": 0,
+        "rgt": 0,
+        "depth": 0
+    },
+    {
+        "id": 256,
+        "name": "رخصه السائق",
+        "parent_id": null,
+        "lft": 0,
+        "rgt": 0,
+        "depth": 0
+    },
+    {
+        "id": 257,
+        "name": "رخصه العربيه",
+        "parent_id": null,
+        "lft": 0,
+        "rgt": 0,
+        "depth": 0
+    },
+    {
+        "id": 258,
+        "name": "صور الجوازات",
+        "parent_id": null,
+        "lft": 0,
+        "rgt": 0,
+        "depth": 0
+    },
+    {
+        "id": 259,
+        "name": "وصف الخدمه",
+        "parent_id": null,
+        "lft": 0,
+        "rgt": 0,
+        "depth": 0
+    },
+    {
+        "id": 260,
+        "name": "صور الطبخ",
+        "parent_id": null,
+        "lft": 0,
+        "rgt": 0,
+        "depth": 0
+    }
+]

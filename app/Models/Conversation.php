@@ -11,11 +11,12 @@ class Conversation extends Model
 
 
     protected $fillable = [
-        'user_phone', 'service_number_id', 'current_step_id', 'status', 'finished_at'
+        'user_phone', 'service_number_id', 'current_step_id', 'status','context', 'finished_at'
     ];
 
     protected $casts = [
-        'status' => ConversationStatusEnum::class
+        'status' => ConversationStatusEnum::class,
+        'context' => 'array'
     ];
 
     public function serviceNumber()

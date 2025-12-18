@@ -20,6 +20,7 @@ class FlowStepAction extends Model
     ];
 
     protected $casts = [
-        'action_type' => FlowStepActionTypeEnum::class
+        'action_type' => FlowStepActionTypeEnum::class,
+        'action_config' => 'array'
     ];
 }

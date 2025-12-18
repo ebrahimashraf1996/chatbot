@@ -11,11 +11,13 @@ class ServiceNumber extends Model
 
 
     protected $fillable = [
-        'flow_id', 'name', 'phone_number', 'twilio_sid', 'twilio_token', 'status'
+        'flow_id', 'name', 'phone_number', 'service_type', 'config', 'status'
     ];
 
     protected $casts = [
-        'status' => ServiceNumberStatusEnum::class
+        'status' => ServiceNumberStatusEnum::class,
+        'config' => 'array'
+
     ];
 
     public function conversations()
@@ -26,4 +28,5 @@ class ServiceNumber extends Model
     public function flow() {
         return $this->belongsTo(Flow::class, 'flow_id');
     }
+
 }

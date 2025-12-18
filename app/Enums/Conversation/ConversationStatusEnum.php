@@ -15,6 +15,8 @@ enum ConversationStatusEnum: string
         return match ($this) {
             self::Active => __('Active'),
             self::Finished => __('Finished'),
+            self::Abandoned => __('Abandoned'),
+            self::Failed => __('Failed'),
         };
     }
 }

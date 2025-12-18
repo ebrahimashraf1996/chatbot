@@ -121,7 +121,7 @@ class FlowSeeder extends Seeder
             'is_start' => false,
             'order' => 3,
             'delay_duration' => 5,
-            'step_type' => FlowStepTypeEnum::Question,
+            'step_type' => FlowStepTypeEnum::Action,
         ]);
 
 
@@ -167,7 +167,8 @@ class FlowSeeder extends Seeder
         $step4 = FlowStep::create([
             'flow_id' => $flow->id,
             'question_text' => 'بيانات طلبك :
-            {context.order_info}',
+            {context.order_info}
+            شكرا لإستخدامك خدمة الرد الآلي',
             'expected_answer_type' => FlowStepExpectedAnswerTypeEnum::End,
             'next_step_id' => null,
             'is_end' => true,
@@ -286,6 +287,12 @@ class FlowSeeder extends Seeder
             'phone_number' => '+201149495639',
             'in' => '00:00:00',
             'out' => '23:59:59',
+//            'service_type' => 'ultra_message',
+//            'config' => json_encode([
+//                'token' => '49gi4z96r24v3kmk',
+//                'url' => 'https://api.ultramsg.com/instance149341/',
+//                'instance' => 'instance149341',
+//            ]),
             'status' => ServiceNumberStatusEnum::Active
         ]);
 
