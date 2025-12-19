@@ -1,86 +1,123 @@
 <?php
+
 namespace App\Services;
 
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
 
-class  WhatsappMessageService{
+class WhatsappMessageService
+{
+    private string $token;
+    private string $url;
+    private int $timeout;
+    private int $retryTimes;
+    private int $retrySleep;
 
-    public function sendMessage($phone, $msg)
+    public function __construct()
     {
-        $token = config('whats_app.token');
-        $url = config('whats_app.url');
-//        $instance = config('whats_app.instance');
-        $params=array(
-            'token' => $token,
-            'to' => $phone,
-            'body' => $msg
-        );
-        $curl = curl_init();
-        curl_setopt_array($curl, array(
-            CURLOPT_URL => $url."messages/chat",
-            CURLOPT_RETURNTRANSFER => true,
-            CURLOPT_ENCODING => "",
-            CURLOPT_MAXREDIRS => 10,
-            CURLOPT_TIMEOUT => 30,
-            CURLOPT_SSL_VERIFYHOST => 0,
-            CURLOPT_SSL_VERIFYPEER => 0,
-            CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
-            CURLOPT_CUSTOMREQUEST => "POST",
-            CURLOPT_POSTFIELDS => http_build_query($params),
-            CURLOPT_HTTPHEADER => array(
-                "content-type: application/x-www-form-urlencoded"
-            ),
-        ));
-
-        $response = curl_exec($curl);
-        $err = curl_error($curl);
-
-        curl_close($curl);
-
-        Log::error("cURL Error #:" . $err);
-
+        $this->token = config('whats_app.token');
+        $this->url = rtrim(config('whats_app.url'), '/');
+        $this->timeout = config('whats_app.timeout', 30);
+        $this->retryTimes = config('whats_app.retry_times', 3);
+        $this->retrySleep = config('whats_app.retry_sleep', 100);
     }
 
-    public function sendDocument($phone, $file_url, $original_name, $ext, $file_name = null) {
+    /**
+     * Send a text message via WhatsApp
+     *
+     * @param string $phone Recipient phone number
+     * @param string $message Message content
+     * @return bool Success status
+     */
+    public function sendMessage(string $phone, string $message): bool
+    {
+        try {
+            $response = Http::timeout($this->timeout)
+                ->retry($this->retryTimes, $this->retrySleep)
+                ->asForm()
+                ->post("{$this->url}/messages/chat", [
+                    'token' => $this->token,
+                    'to' => $phone,
+                    'body' => $message
+                ]);
 
-        $token = config('whats_app.token');
-        $url = config('whats_app.url');
-        $file = $file_url;
-        $file_ext = $ext;
-        $full_name = $original_name;
+            if ($response->successful()) {
+                Log::info('WhatsApp message sent successfully', [
+                    'phone' => $phone,
+                    'message_length' => strlen($message),
+                    'response' => $response->json()
+                ]);
+                return true;
+            }
 
-        $file_name = $file_name != null ? "{$file_name}.{$file_ext}" : $full_name;
+            Log::error('WhatsApp message send failed', [
+                'phone' => $phone,
+                'status' => $response->status(),
+                'response_body' => $response->body()
+            ]);
+            return false;
 
-        $params=array(
-            'token' => $token,
-            'to' => $phone,
-            'filename' => $file_name,
-            'document' => $file,
-            'caption' => ''
-        );
-        $curl = curl_init();
-        curl_setopt_array($curl, array(
-            CURLOPT_URL => $url."messages/document",
-            CURLOPT_RETURNTRANSFER => true,
-            CURLOPT_ENCODING => "",
-            CURLOPT_MAXREDIRS => 10,
-            CURLOPT_TIMEOUT => 30,
-            CURLOPT_SSL_VERIFYHOST => 0,
-            CURLOPT_SSL_VERIFYPEER => 0,
-            CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
-            CURLOPT_CUSTOMREQUEST => "POST",
-            CURLOPT_POSTFIELDS => http_build_query($params),
-            CURLOPT_HTTPHEADER => array(
-                "content-type: application/x-www-form-urlencoded"
-            ),
-        ));
-
-        $response = curl_exec($curl);
-        $err = curl_error($curl);
-
-        curl_close($curl);
-        Log::error("cURL Error #:" . $err);
-
+        } catch (\Exception $e) {
+            Log::error('WhatsApp message exception', [
+                'phone' => $phone,
+                'error' => $e->getMessage(),
+                'trace' => $e->getTraceAsString()
+            ]);
+            return false;
+        }
     }
 
+    /**
+     * Send a document via WhatsApp
+     *
+     * @param string $phone Recipient phone number
+     * @param string $fileUrl Document URL
+     * @param string $originalName Original file name
+     * @param string $ext File extension
+     * @param string|null $fileName Custom file name (optional)
+     * @return bool Success status
+     */
+    public function sendDocument(string $phone, string $fileUrl, string $originalName, string $ext, ?string $fileName = null): bool
+    {
+        try {
+            $fileName = $fileName ? "{$fileName}.{$ext}" : $originalName;
+
+            $response = Http::timeout($this->timeout)
+                ->retry($this->retryTimes, $this->retrySleep)
+                ->asForm()
+                ->post("{$this->url}/messages/document", [
+                    'token' => $this->token,
+                    'to' => $phone,
+                    'filename' => $fileName,
+                    'document' => $fileUrl,
+                    'caption' => ''
+                ]);
+
+            if ($response->successful()) {
+                Log::info('WhatsApp document sent successfully', [
+                    'phone' => $phone,
+                    'filename' => $fileName,
+                    'response' => $response->json()
+                ]);
+                return true;
+            }
+
+            Log::error('WhatsApp document send failed', [
+                'phone' => $phone,
+                'filename' => $fileName,
+                'status' => $response->status(),
+                'response_body' => $response->body()
+            ]);
+            return false;
+
+        } catch (\Exception $e) {
+            Log::error('WhatsApp document exception', [
+                'phone' => $phone,
+                'filename' => $fileName ?? $originalName,
+                'error' => $e->getMessage(),
+                'trace' => $e->getTraceAsString()
+            ]);
+            return false;
+        }
+    }
 }
