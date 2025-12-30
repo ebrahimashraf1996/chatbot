@@ -11,6 +11,9 @@ use Illuminate\Support\Facades\Log;
 
 class ConversationService
 {
+    public function __construct(
+        private FlowCacheService $cacheService
+    ) {}
     /**
      * Find active conversation for a user and service number
      *
