@@ -117,10 +117,11 @@ class AnswerController extends Controller
      */
     public function sync(Request $request, FlowStep $step): JsonResponse
     {
+
         $validator = Validator::make($request->all(), [
             'answers' => 'required|array',
             'answers.*.id' => 'nullable|exists:answers,id',
-            'answers.*.answer_value' => 'required|string|max:255',
+            'answers.*.answer_value' => 'required|integer|max:255',
             'answers.*.answer_label' => 'nullable|string|max:255',
             'answers.*.next_step_id' => 'nullable|exists:flow_steps,id'
         ]);
@@ -179,7 +180,7 @@ class AnswerController extends Controller
             return response()->json([
                 'success' => true,
                 'message' => 'Answers synchronized successfully',
-                'data' => collect($synced)->load('nextStep:id,step_name')
+                'data' => $synced
             ]);
         } catch (\Exception $e) {
             DB::rollBack();

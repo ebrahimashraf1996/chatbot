@@ -11,6 +11,7 @@
         "ext-json": "*",
         "filament/filament": "^3.2",
         "guzzlehttp/guzzle": "^7.10",
+        "inertiajs/inertia-laravel": "^2.0",
         "laravel/framework": "^12.0",
         "laravel/tinker": "^2.10.1",
         "twilio/sdk": "^8.7"
